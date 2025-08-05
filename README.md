@@ -1,6 +1,6 @@
-# DevRel Agent: AI-Powered Developer Relations Platform
+# DevRel Agent
 
-An event-driven AI agent that serves as a complete DevRel professional for AI startups, handling the full spectrum of developer relations work - from social media management to demo creation to community engagement.
+An AI-powered platform for automated developer relations management.
 
 ## 🚀 Quick Start
 
@@ -27,52 +27,33 @@ devrel-agent/
 ├── app/
 │   ├── agents/           # Agent implementations
 │   ├── core/            # Core functionality
-│   ├── mcp/             # MCP server layer
-│   ├── knowledge/       # Knowledge base management
-│   ├── triggers/        # Event-driven triggers
-│   └── api/            # FastAPI endpoints
-├── config/              # Configuration files
+│   ├── mcp/             # Data access layer
+│   ├── knowledge/       # Knowledge management
+│   ├── triggers/        # Event triggers
+│   └── api/            # API endpoints
+├── config/              # Configuration
 ├── tests/              # Test suite
-├── docker/             # Docker configurations
+├── docker/             # Docker configs
 └── docs/              # Documentation
 ```
 
-## 🎯 Current Status: Phase 1 - Foundation
+## 🎯 Current Status
 
-**Implemented:**
-- ✅ Project structure and core architecture
-- ✅ FastAPI application setup
-- ✅ Basic agent orchestration
-- ✅ Vector database integration (Pinecone)
-- ✅ MCP server foundation
-- ✅ Webhook infrastructure
+**Phase 1 - Foundation** ✅
+- Core architecture and API setup
+- Database and knowledge base integration
+- Basic agent framework
 
-**In Progress:**
-- 🔄 Social media monitoring
-- 🔄 Knowledge base ingestion pipeline
-- 🔄 Basic agent implementations
+**Next:** Content generation and automation features
 
 ## 🛠️ Tech Stack
 
 - **Backend:** Python/FastAPI
-- **Knowledge Base:** Pinecone Vector Database
-- **ML Pipeline:** daft.io (planned)
+- **Database:** PostgreSQL
+- **Vector Store:** Pinecone
 - **Deployment:** Docker
-- **Integrations:** GitHub, Twitter, Reddit, Discord APIs
-
-## 📊 Business Model
-
-- **Pricing:** $8K-20K/month per company
-- **Target:** AI startups with $1M+ ARR
-- **Value:** 80% of DevRel value at 20% of cost
-
-## 🎯 Success Metrics
-
-- Developer sign-ups and API adoption
-- Community engagement rates
-- Response time and content quality scores
-- Customer retention and satisfaction
+- **Integrations:** GitHub, Twitter, Reddit, Discord
 
 ## 📝 License
 
-MIT License - see LICENSE file for details 
+MIT License 
